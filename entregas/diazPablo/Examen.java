@@ -27,10 +27,31 @@ public class Examen {
 
         int[][] gallinas = { { 3, 4 }, { 1, 19 }, { 10, 2 }, { 12, 15 }, { 9, 15 } };
 
+        static boolean[] activa = {
+                true, true, true, true, true
+
+        };
+
+
+        static int capturadas = 0;
+        static int turno = 0;
+
+        public static void main(String [] args) {
+            inicializarMundo();
+            
+            while (capturados < 5 && tecla != "Q") {
+                
+                system.out.println(Turno + turno);
+                system.out.println("Gallinas capturadas: " + capturadas "5/");
+                system.out.print(WASD (Q para salir): ");
+                
+            }
+        }
     }
 
     static void limpiarPantalla() {
         System.out.print("\033[H\033[2J");
         System.out.flush();
+
     }
 }
