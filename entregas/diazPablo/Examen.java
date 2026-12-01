@@ -44,7 +44,23 @@ public class Examen {
                 system.out.println(Turno + turno);
                 system.out.println("Gallinas capturadas: " + capturadas "5/");
                 system.out.print(WASD (Q para salir): ");
-                
+             
+            int nuevafila = filaCampesino;
+            int nuevaColumna = columnaCampesino;
+        
+            
+        switch (tecla){
+           case "W":
+           
+           case "S"
+
+           case
+        
+        
+
+            
+
+
             }
         }
     }
